@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nayantara Multipurpose Hall - Excellence in Every Event | Akluj</title>
+    <meta name="description" content="The premier destination in Akluj for Weddings, Receptions, and Grand Celebrations. Royal & Traditional Dining, Grand Decoration & Event Management." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4 {
+        font-family: 'Playfair Display', serif;
+      }
+
+      .gold-text {
+        color: #D4AF37;
+      }
+
+      .gold-bg {
+        background-color: #D4AF37;
+      }
+
+      .charcoal-bg {
+        background-color: #1a1a1a;
+      }
+
+      .hero-overlay {
+        background: linear-gradient(135deg, rgba(26, 26, 26, 0.85) 0%, rgba(26, 26, 26, 0.7) 100%);
+      }
+
+      .gold-gradient {
+        background: linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%);
+      }
+
+      .service-card {
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 2px solid transparent;
+      }
+
+      .service-card:hover {
+        transform: translateY(-8px);
+        border-color: #D4AF37;
+        box-shadow: 0 20px 40px rgba(212, 175, 55, 0.2);
+      }
+
+      .feature-icon {
+        transition: all 0.3s ease;
+      }
+
+      .feature-card:hover .feature-icon {
+        transform: scale(1.1) rotate(5deg);
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        width: 60px;
+        height: 60px;
+        bottom: 30px;
+        right: 30px;
+        background-color: #25d366;
+        color: #FFF;
+        border-radius: 50px;
+        text-align: center;
+        font-size: 30px;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        animation: pulse 2s infinite;
+      }
+
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+        }
+        50% {
+          box-shadow: 0 4px 30px rgba(37, 211, 102, 0.7);
+        }
+        100% {
+          box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+        }
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%);
+        color: #1a1a1a;
+        font-weight: 600;
+        padding: 14px 32px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: #D4AF37;
+        font-weight: 600;
+        padding: 14px 32px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        border: 2px solid #D4AF37;
+        cursor: pointer;
+        font-size: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .btn-secondary:hover {
+        background-color: #D4AF37;
+        color: #1a1a1a;
+        transform: translateY(-2px);
+      }
+
+      .divider {
+        height: 2px;
+        width: 80px;
+        background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+        margin: 20px auto;
+      }
+
+      @media (max-width: 768px) {
+        .whatsapp-float {
+          width: 50px;
+          height: 50px;
+          bottom: 20px;
+          right: 20px;
+          font-size: 24px;
+        }
+      }
+
+      .package-badge {
+        display: inline-block;
+        background: #D4AF37;
+        color: #1a1a1a;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+
+      .scroll-smooth {
+        scroll-behavior: smooth;
+      }
+    </style>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+  <body class="scroll-smooth bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 charcoal-bg border-b border-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <div class="flex items-center">
+            <h1 class="text-2xl md:text-3xl font-bold gold-text">Nayantara</h1>
+          </div>
+          <div class="hidden md:flex space-x-8">
+            <a href="#services" class="text-gray-300 hover:text-yellow-500 transition-colors">Services</a>
+            <a href="#features" class="text-gray-300 hover:text-yellow-500 transition-colors">Features</a>
+            <a href="#contact" class="text-gray-300 hover:text-yellow-500 transition-colors">Contact</a>
+          </div>
+          <div>
+            <a href="tel:+919665447000" class="btn-primary">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              Book Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1519167758481-83f29da8c4d0?w=1920&q=80"
+          alt="Luxury Wedding Venue"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 hero-overlay"></div>
+      </div>
+
+      <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+        <div class="mb-6">
+          <span class="package-badge">AKLUJ'S PREMIER VENUE</span>
+        </div>
+        <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+          Nayantara Multipurpose Hall
+        </h1>
+        <p class="text-2xl md:text-3xl gold-text mb-4 font-semibold">
+          Excellence in Every Event
+        </p>
+        <div class="divider"></div>
+        <p class="text-lg md:text-xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed">
+          The premier destination in Akluj for Weddings, Receptions, and Grand Celebrations
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <a href="#contact" class="btn-primary">
+            <i data-lucide="calendar" class="w-5 h-5"></i>
+            Book Your Event
+          </a>
+          <a href="https://maps.app.goo.gl/5gC87gucdzLzPbZZ9" target="_blank" class="btn-secondary">
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+            Get Directions
+          </a>
+        </div>
+      </div>
+
+      <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <i data-lucide="chevron-down" class="w-8 h-8 gold-text"></i>
+      </div>
+    </section>
+
+    <!-- Service Ecosystem -->
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            Our Service Ecosystem
+          </h2>
+          <div class="divider"></div>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto mt-6">
+            Seamlessly integrated services to create unforgettable moments
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-12">
+          <!-- Nayantara Hall & Vaishnavi Caterers -->
+          <div class="service-card charcoal-bg rounded-2xl overflow-hidden shadow-xl">
+            <div class="h-64 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1555244162-803834f70033?w=800&q=80"
+                alt="Fine Dining"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex items-center gap-3 mb-4">
+                <i data-lucide="utensils" class="w-8 h-8 gold-text"></i>
+                <h3 class="text-2xl md:text-3xl font-bold text-white">
+                  Nayantara Hall & Vaishnavi Caterers
+                </h3>
+              </div>
+              <p class="text-xl gold-text font-semibold mb-4">
+                Royal & Traditional Dining
+              </p>
+              <p class="text-gray-300 leading-relaxed mb-6">
+                Experience authentic culinary excellence with our premium catering services.
+                From traditional Indian delicacies to contemporary fusion cuisine, we serve
+                memories on every plate.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-4 py-2 bg-gray-800 text-gray-300 rounded-full text-sm">Multi-Cuisine</span>
+                <span class="px-4 py-2 bg-gray-800 text-gray-300 rounded-full text-sm">Custom Menus</span>
+                <span class="px-4 py-2 bg-gray-800 text-gray-300 rounded-full text-sm">500+ Capacity</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Morya Events Bamnod -->
+          <div class="service-card charcoal-bg rounded-2xl overflow-hidden shadow-xl">
+            <div class="h-64 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1464047736614-af63643285bf?w=800&q=80"
+                alt="Event Decoration"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+              />
+            </div>
+            <div class="p-8">
+              <div class="flex items-start gap-3 mb-4">
+                <i data-lucide="sparkles" class="w-8 h-8 gold-text"></i>
+                <h3 class="text-2xl md:text-3xl font-bold text-white">
+                  Morya Events Bamnod
+                </h3>
+              </div>
+              <p class="text-xl gold-text font-semibold mb-4">
+                Grand Decoration & Event Management
+              </p>
+              <p class="text-gray-300 leading-relaxed mb-6">
+                Transform your vision into reality with spectacular decorations and flawless
+                event coordination. Our expert team ensures every detail reflects elegance
+                and sophistication.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-4 py-2 bg-gray-800 text-gray-300 rounded-full text-sm">Theme Decor</span>
+                <span class="px-4 py-2 bg-gray-800 text-gray-300 rounded-full text-sm">Lighting</span>
+                <span class="px-4 py-2 bg-gray-800 text-gray-300 rounded-full text-sm">Full Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Options -->
+        <div class="gold-gradient rounded-2xl p-8 md:p-12 text-center shadow-2xl">
+          <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+            Flexible Booking Options
+          </h3>
+          <p class="text-lg md:text-xl text-gray-800 mb-8 max-w-3xl mx-auto leading-relaxed">
+            Choose individual services or book our complete event package for a seamless, all-inclusive celebration experience
+          </p>
+          <div class="grid sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            <div class="bg-white bg-opacity-30 backdrop-blur-sm rounded-xl p-6 border-2 border-gray-900">
+              <i data-lucide="building" class="w-12 h-12 mx-auto mb-3 text-gray-900"></i>
+              <h4 class="text-xl font-bold text-gray-900 mb-2">Hall Only</h4>
+              <p class="text-gray-800">Book the venue separately</p>
+            </div>
+            <div class="bg-white bg-opacity-30 backdrop-blur-sm rounded-xl p-6 border-2 border-gray-900">
+              <i data-lucide="utensils-crossed" class="w-12 h-12 mx-auto mb-3 text-gray-900"></i>
+              <h4 class="text-xl font-bold text-gray-900 mb-2">Add Services</h4>
+              <p class="text-gray-800">Customize with catering or decor</p>
+            </div>
+            <div class="bg-white bg-opacity-50 backdrop-blur-sm rounded-xl p-6 border-4 border-gray-900 transform scale-105">
+              <i data-lucide="crown" class="w-12 h-12 mx-auto mb-3 text-gray-900"></i>
+              <h4 class="text-xl font-bold text-gray-900 mb-2">Complete Package</h4>
+              <p class="text-gray-800 font-semibold">All-inclusive luxury</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 charcoal-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+            World-Class Facilities
+          </h2>
+          <div class="divider"></div>
+          <p class="text-xl text-gray-400 max-w-3xl mx-auto mt-6">
+            Everything you need for a perfect celebration under one roof
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="feature-card bg-gray-900 rounded-xl p-8 text-center hover:shadow-2xl transition-all duration-300">
+            <div class="feature-icon gold-bg w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="users" class="w-10 h-10 text-gray-900"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-4">Spacious Capacity</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Accommodate up to 500 guests comfortably with flexible seating arrangements and ample space for all your event needs.
+            </p>
+          </div>
+
+          <div class="feature-card bg-gray-900 rounded-xl p-8 text-center hover:shadow-2xl transition-all duration-300">
+            <div class="feature-icon gold-bg w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="chef-hat" class="w-10 h-10 text-gray-900"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-4">Premium Catering</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Vaishnavi Caterers delivers royal dining experiences with authentic traditional flavors and contemporary culinary artistry.
+            </p>
+          </div>
+
+          <div class="feature-card bg-gray-900 rounded-xl p-8 text-center hover:shadow-2xl transition-all duration-300">
+            <div class="feature-icon gold-bg w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="wand-2" class="w-10 h-10 text-gray-900"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-4">Elegant Decor</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Morya Events transforms spaces into breathtaking settings with grand decorations, lighting, and complete event management.
+            </p>
+          </div>
+
+          <div class="feature-card bg-gray-900 rounded-xl p-8 text-center hover:shadow-2xl transition-all duration-300">
+            <div class="feature-icon gold-bg w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="car" class="w-10 h-10 text-gray-900"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-4">Ample Parking</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Convenient and secure parking facilities for all your guests, ensuring a hassle-free arrival experience.
+            </p>
+          </div>
+
+          <div class="feature-card bg-gray-900 rounded-xl p-8 text-center hover:shadow-2xl transition-all duration-300">
+            <div class="feature-icon gold-bg w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="music" class="w-10 h-10 text-gray-900"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-4">Premium Sound System</h3>
+            <p class="text-gray-400 leading-relaxed">
+              State-of-the-art audio-visual equipment and lighting systems to set the perfect ambiance for your celebration.
+            </p>
+          </div>
+
+          <div class="feature-card bg-gray-900 rounded-xl p-8 text-center hover:shadow-2xl transition-all duration-300">
+            <div class="feature-icon gold-bg w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="wind" class="w-10 h-10 text-gray-900"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-4">Climate Controlled</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Fully air-conditioned halls ensure your guests remain comfortable throughout the event, regardless of the season.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            Contact & Booking
+          </h2>
+          <div class="divider"></div>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto mt-6">
+            Connect with us to start planning your perfect event
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+          <!-- Contact Information -->
+          <div class="space-y-8">
+            <div class="charcoal-bg rounded-2xl p-8">
+              <div class="flex items-start gap-4 mb-6">
+                <div class="gold-bg w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="phone" class="w-6 h-6 text-gray-900"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-xl font-bold text-white mb-2">Hall & Catering Booking</h3>
+                  <p class="text-gray-400 mb-3">Primary Contact</p>
+                  <p class="text-2xl font-bold gold-text mb-2">Nitin Zambare</p>
+                  <a href="tel:+919665447000" class="text-white hover:text-yellow-500 transition-colors text-lg flex items-center gap-2 mb-2">
+                    <i data-lucide="phone-call" class="w-5 h-5"></i>
+                    +91 96654 47000
+                  </a>
+                  <a href="mailto:nitinzambare7000@gmail.com" class="text-white hover:text-yellow-500 transition-colors flex items-center gap-2">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                    nitinzambare7000@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="charcoal-bg rounded-2xl p-8">
+              <div class="flex items-start gap-4 mb-6">
+                <div class="gold-bg w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="sparkles" class="w-6 h-6 text-gray-900"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-xl font-bold text-white mb-2">Event Decoration</h3>
+                  <p class="text-gray-400 mb-3">Morya Events Bamnod</p>
+                  <p class="text-2xl font-bold gold-text mb-2">Girish Zambare</p>
+                  <a href="tel:+919284501251" class="text-white hover:text-yellow-500 transition-colors text-lg flex items-center gap-2">
+                    <i data-lucide="phone-call" class="w-5 h-5"></i>
+                    +91 92845 01251
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="gold-gradient rounded-2xl p-8">
+              <div class="flex items-start gap-4">
+                <div class="bg-gray-900 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="map-pin" class="w-6 h-6 gold-text"></i>
+                </div>
+                <div class="flex-1">
+                  <h3 class="text-xl font-bold text-gray-900 mb-2">Location</h3>
+                  <p class="text-gray-800 mb-4">Nayantara Multipurpose Hall, Akluj</p>
+                  <a href="https://maps.app.goo.gl/5gC87gucdzLzPbZZ9" target="_blank" class="inline-flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-lg hover:bg-gray-800 transition-colors">
+                    <i data-lucide="navigation" class="w-5 h-5"></i>
+                    Get Directions
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Actions -->
+          <div class="charcoal-bg rounded-2xl p-8 md:p-12">
+            <h3 class="text-3xl font-bold text-white mb-6">Ready to Book?</h3>
+            <p class="text-gray-400 mb-8 leading-relaxed">
+              Contact us today to discuss your event requirements. Our team is ready to help you create an unforgettable celebration.
+            </p>
+
+            <div class="space-y-4 mb-8">
+              <a href="tel:+919665447000" class="btn-primary w-full justify-center text-lg">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+                Call Now: +91 96654 47000
+              </a>
+              <a href="https://wa.me/919665447000?text=Hi%2C%20I%27m%20interested%20in%20booking%20Nayantara%20Multipurpose%20Hall" target="_blank" class="btn-secondary w-full justify-center text-lg">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                WhatsApp Us
+              </a>
+              <a href="mailto:nitinzambare7000@gmail.com?subject=Event%20Booking%20Inquiry" class="btn-secondary w-full justify-center text-lg">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+                Email Inquiry
+              </a>
+            </div>
+
+            <div class="border-t border-gray-700 pt-6">
+              <h4 class="text-xl font-bold text-white mb-4">Operating Hours</h4>
+              <div class="space-y-2 text-gray-400">
+                <div class="flex justify-between">
+                  <span>Monday - Sunday</span>
+                  <span class="gold-text font-semibold">Available 24/7</span>
+                </div>
+                <p class="text-sm text-gray-500 mt-4">
+                  We're always available to answer your questions and help plan your perfect event.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="charcoal-bg border-t border-gray-800 py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+          <div>
+            <h3 class="text-2xl font-bold gold-text mb-4">Nayantara Multipurpose Hall</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Akluj's premier destination for weddings, receptions, and grand celebrations.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
+            <ul class="space-y-2">
+              <li><a href="#services" class="text-gray-400 hover:text-yellow-500 transition-colors">Our Services</a></li>
+              <li><a href="#features" class="text-gray-400 hover:text-yellow-500 transition-colors">Features</a></li>
+              <li><a href="#contact" class="text-gray-400 hover:text-yellow-500 transition-colors">Contact Us</a></li>
+              <li><a href="https://maps.app.goo.gl/5gC87gucdzLzPbZZ9" target="_blank" class="text-gray-400 hover:text-yellow-500 transition-colors">Get Directions</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-bold text-white mb-4">Connect With Us</h4>
+            <div class="space-y-3">
+              <a href="tel:+919665447000" class="text-gray-400 hover:text-yellow-500 transition-colors flex items-center gap-2">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                +91 96654 47000
+              </a>
+              <a href="mailto:nitinzambare7000@gmail.com" class="text-gray-400 hover:text-yellow-500 transition-colors flex items-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+                nitinzambare7000@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 text-center">
+          <p class="text-gray-500">
+            &copy; 2026 Nayantara Multipurpose Hall. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919665447000?text=Hi%2C%20I%27m%20interested%20in%20booking%20Nayantara%20Multipurpose%20Hall"
+       target="_blank"
+       class="whatsapp-float"
+       aria-label="WhatsApp">
+      <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+    <script>
+      lucide.createIcons();
+
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            const offset = 80;
+            const targetPosition = target.offsetTop - offset;
+            window.scrollTo({
+              top: targetPosition,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 50) {
+          nav.style.backgroundColor = 'rgba(26, 26, 26, 0.98)';
+          nav.style.backdropFilter = 'blur(10px)';
+        } else {
+          nav.style.backgroundColor = '#1a1a1a';
+          nav.style.backdropFilter = 'none';
+        }
+      });
+    </script>
+  </body>
+  </html>
